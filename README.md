@@ -66,9 +66,46 @@ reproduction are available in this repository.
 - [Component placement and wire jumpers (PDF)](hardware/gerber/target/radSense_V1.4_PCB_MNT.pdf)
 - [TARGET 3001! project file](hardware/gerber/target/radSense_V1.4.T3001)
 - [Gerber files, BOM and CPL (ZIP)](hardware/gerber/radSense__V1.4.zip)
+- [3D-printed protection shield](hardware/3d-print/README.md)
 
 The PCB can be manufactured by a PCB service or produced
 using suitable DIY PCB manufacturing equipment.
+
+## 3D-Printed Protection Shield
+
+A two-part 3D-printed protection shield is available
+for the radSense V1.4 PCB.
+
+The lower and upper protection shields reduce the risk
+of accidental contact with the electronic components,
+the Geiger-Müller tube and the high-voltage section.
+
+Both STL files and the editable OpenSCAD source file
+are provided.
+
+- [Lower protection shield (STL)](hardware/3d-print/radsense_V1.4_protection_shield_lower_part.stl)
+- [Upper protection shield (STL)](hardware/3d-print/radsense_V1.4_protection_shield_upper_part.stl)
+- [OpenSCAD source file](hardware/3d-print/radsense_V1.4_protection_shield.scad)
+
+Recommended printing materials are PETG, ABS and ASA.
+
+The PCB is placed between the lower and upper
+protection shields.
+
+Both parts are secured using M3 hex socket head
+cap screws with a length of 10 to 16 mm.
+
+The screws are inserted from the lower part and screwed
+directly into the upper part.
+
+No additional nuts are required.
+
+The protection shield is not a waterproof enclosure
+or a certified electrical safety barrier.
+
+Detailed printing and assembly information:
+
+[3D-Printed Protection Shield](hardware/3d-print/README.md)
 
 ## Firmware
 
@@ -198,6 +235,7 @@ protection instrument.
 - [High-voltage adjustment](documentation/voltage-adjustment.md)
 - [I2C interface documentation](documentation/i2c-interface.md)
 - [Firmware and programming instructions](firmware/README.md)
+- [3D-printed protection shield](hardware/3d-print/README.md)
 - [Credits and acknowledgements](CREDITS.md)
 - [Changelog](CHANGELOG.md)
 
@@ -221,6 +259,10 @@ This high voltage must never be touched.
 Capacitors may retain dangerous voltages even after
 the power supply has been disconnected.
 
+The 3D-printed protection shield reduces the risk
+of accidental contact but does not replace appropriate
+electrical safety precautions.
+
 Read the safety instructions before assembling,
 adjusting or operating the device.
 
@@ -228,7 +270,7 @@ adjusting or operating the device.
 
 ## Open-Source Licenses
 
-Hardware:
+Hardware, including the 3D-printed protection shield:
 
 Creative Commons Attribution-ShareAlike 3.0 United States
 (CC BY-SA 3.0 US)
@@ -278,6 +320,6 @@ components and reproducible hardware designs.
 Jürgen Lessner
 
 Hardware redesign, PCB layout, firmware development,
-prototype construction, testing and documentation.
+3D design, prototype construction, testing and documentation.
 
 https://meshtastic.at/
