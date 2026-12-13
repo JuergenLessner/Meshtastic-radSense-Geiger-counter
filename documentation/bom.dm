@@ -1,4 +1,4 @@
-#radSense V1.4 – Bill of Materials (BOM)
+# radSense V1.4 – Bill of Materials (BOM)
 
 ## Electronic Components
 
