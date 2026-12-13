@@ -50,6 +50,41 @@ Omitting these components slightly reduces power consumption,
 which may be beneficial for battery-powered and solar-powered
 Meshtastic nodes.
 
+## Mechanical Components and Protection Shield
+
+| Qty | Item | Description |
+|---:|---|---|
+| 1 | Lower protection shield | 3D-printed part |
+| 1 | Upper protection shield | 3D-printed part |
+| As required | M3 × 10 to M3 × 16 | Hex socket head cap screws |
+| As required | PETG, ABS or ASA | 3D printing material |
+
+The radSense V1.4 PCB is placed between the lower
+and upper protection shields.
+
+The M3 screws are inserted from the lower part and
+screwed directly into the upper part.
+
+No additional nuts are required.
+
+Select a suitable screw length to prevent interference
+with the electronic components.
+
+The protection shield reduces the risk of accidental
+contact with the electronic components and the
+high-voltage section.
+
+It is not a certified electrical safety barrier
+or a waterproof enclosure.
+
+### 3D Printing Files
+
+- [Lower protection shield (STL)](../hardware/3d-print/radsense_V1.4_protection_shield_lower_part.stl)
+- [Upper protection shield (STL)](../hardware/3d-print/radsense_V1.4_protection_shield_upper_part.stl)
+- [OpenSCAD source file](../hardware/3d-print/radsense_V1.4_protection_shield.scad)
+
+[3D Printing and Assembly Instructions](../hardware/3d-print/README.md)
+
 ## Additional Equipment for Programming
 
 | Qty | Item | Description |
