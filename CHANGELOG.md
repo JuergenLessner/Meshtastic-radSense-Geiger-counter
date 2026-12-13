@@ -1,35 +1,98 @@
-# Changelog
+# radSense – Changelog
 
-All notable changes to the Meshtastic RadSens Geiger Counter
-project will be documented in this file.
+All notable changes to the radSense Geiger Counter
+project are documented in this file.
 
 Hardware and firmware versions are maintained independently.
 
-## Unreleased
+## Version 1.4 – December 2026
 
-### Hardware V1.3
+### Hardware
 
-- Hardware design based on the MightyOhm Geiger Counter.
-- Schematic and PCB layout created using TARGET 3001!
-- ATmega328P microcontroller.
-- RadSens-compatible I2C interface.
-- I2C address: 0x66.
-- Six-pin ISP programming connector.
-- Diagnostic LEDs for pulse detection and data availability.
-- Gerber manufacturing files.
+- Final PCB layout for the V1.4 release.
+- Improved component placement and PCB routing.
+- Additional solder pads for different capacitor sizes.
+- Integrated status LEDs for pulse detection and data availability.
+- Optional assembly of LEDs D3 and D4 and their common resistor R10.
+- Reduced power consumption when the status LEDs are omitted.
+- Removal of the onboard ISP programming connector.
+- External programming of the ATmega328P before installation.
+- Updated circuit schematic and PCB documentation.
+- Adjustable high-voltage generator for different suitable
+  Geiger-Müller tubes.
 
 ### Firmware
 
-- RadSens-compatible I2C communication.
-- Geiger-Müller tube pulse counting.
-- Radiation measurement and data processing.
-- Firmware development in progress.
+- ATmega328P operating at 3.3 V with an internal 8 MHz clock.
+- RadSens-compatible I2C interface at address 0x66.
+- Interrupt-based Geiger pulse detection.
+- Measurement update every 30 seconds.
+- Software pulse lockout of 20 ms to suppress unwanted
+  electrical interference pulses.
+- Radiation measurement in µR/h.
+- Pulse detection LED on PD0.
+- Data ready LED on PD1.
+- Non-blocking LED timing.
+- English and German source code comments.
+- Arduino source code and precompiled HEX file provided.
+- Documented measurement limitations.
+
+### Hardware Files
+
+- TARGET 3001! project file.
+- Circuit schematic in PDF format.
+- Complete PCB layout in PDF format.
+- PCB bottom layer in PDF format.
+- Component placement and wire jumper documentation.
+- Gerber manufacturing files.
+- Bill of materials (BOM).
+- Component placement list (CPL).
 
 ### Documentation
 
-- Initial GitHub repository structure.
-- Hardware and software licensing.
-- Credits and acknowledgements.
-- Technical documentation in preparation.
-- German construction guide:
-  https://meshtastic.at/radsense/
+- Updated project documentation.
+- External ISP programming instructions.
+- Arduino IDE and MiniCore configuration.
+- RadSens-compatible I2C register documentation.
+- High-voltage adjustment instructions.
+- Electrical and radiation safety instructions.
+- Measurement limitations.
+- German construction and programming guide.
+
+### Project
+
+- Project renamed to radSense.
+- GitHub repository renamed accordingly.
+- Hardware license: CC BY-SA 3.0 US.
+- Firmware license: GNU GPL v3.
+
+## Version 1.3 – Development Prototype
+
+- Initial hardware redesign based on the MightyOhm
+  Geiger Counter.
+- Replacement of obsolete electronic components.
+- Integration of the ATmega328P microcontroller.
+- Development of the RadSens-compatible I2C firmware.
+- Prototype construction and functional testing.
+- Successful integration into Meshtastic.
+- Initial radiation measurements and firmware optimization.
+
+## Project Links
+
+Project introduction:
+
+https://meshtastic.at/radsense/
+
+German construction guide:
+
+https://meshtastic.at/radsense-bauanleitung/
+
+GitHub repository:
+
+https://github.com/JuergenLessner/Meshtastic-radSense-Geiger-counter
+
+## Author
+
+Jürgen Lessner
+
+https://meshtastic.at/
