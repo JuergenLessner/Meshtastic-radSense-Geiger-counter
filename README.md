@@ -59,6 +59,7 @@ tubes.
 All files required for PCB manufacturing and hardware
 reproduction are available in this repository.
 
+- [Bill of materials (BOM)](documentation/bom.md)
 - [Circuit schematic (PDF)](hardware/gerber/target/radSense_V1.4_CIR.pdf)
 - [Complete PCB layout (PDF)](hardware/gerber/target/radSense_V1.4_PCB_ALL.pdf)
 - [PCB bottom layer (PDF)](hardware/gerber/target/radSense_V1.4_PCB_BOT.pdf)
@@ -117,6 +118,22 @@ Omitting the LEDs slightly reduces power consumption,
 which is beneficial for battery-powered and solar-powered
 Meshtastic nodes.
 
+## High-Voltage Adjustment
+
+The operating voltage of the SBM-20 Geiger-Müller tube
+is adjusted to approximately 400 V DC using RV1.
+
+A suitable high-impedance measurement arrangement
+is required for accurate adjustment.
+
+The measurement method used during development employs
+a suitably rated 1 GΩ high-voltage resistor and a digital
+multimeter with a known input impedance.
+
+Detailed instructions:
+
+[High-Voltage Adjustment](documentation/voltage-adjustment.md)
+
 ## I2C Connector
 
 The four-pin connector K6 provides the power supply and
@@ -158,8 +175,7 @@ The 20 ms software pulse lockout suppresses unwanted
 electrical interference pulses.
 
 Up to approximately 100 µR/h, the resulting systematic
-measurement error due to the pulse lockout is relatively
-small.
+measurement error due to the pulse lockout is relatively small.
 
 Above 500 µR/h, the measurement error may reach 26%
 or more, resulting in an underestimation of the actual
@@ -177,6 +193,7 @@ protection instrument.
 ## Documentation
 
 - [Technical documentation](documentation/README.md)
+- [Bill of materials (BOM)](documentation/bom.md)
 - [Safety instructions](documentation/safety.md)
 - [High-voltage adjustment](documentation/voltage-adjustment.md)
 - [I2C interface documentation](documentation/i2c-interface.md)
