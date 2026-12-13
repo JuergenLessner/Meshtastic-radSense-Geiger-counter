@@ -50,6 +50,8 @@ tubes.
 | Software pulse lockout | 20 ms |
 | Measurement unit | µR/h |
 | Register resolution | 0.1 µR/h |
+| Current consumption | Approx. 6 mA at 3.3 V |
+| Power consumption | Approx. 20 mW |
 | PCB dimensions | 120 × 60 mm |
 | PCB copper layers | Single-sided |
 | Components | Through-hole technology |
