@@ -1,5 +1,42 @@
 # radSense – Changelog
 
+## V1.4 – Protection Shield and Documentation Update
+
+December 13, 2026
+
+### Mechanical Design
+
+- Added a two-part 3D-printed protection shield.
+- Added lower and upper protection shield STL files.
+- Added editable OpenSCAD source file.
+- Recommended printing materials: PETG, ABS and ASA.
+- Assembly using M3 hex socket head cap screws,
+  10 to 16 mm in length.
+- No additional nuts required.
+
+### Documentation
+
+- Added 3D printing and assembly instructions.
+- Updated the main README.
+- Updated the technical documentation index.
+- Extended the bill of materials with mechanical components.
+- Extended safety instructions for the protection shield.
+- Added links to STL files and OpenSCAD source file.
+
+### Compatibility
+
+The protection shield is designed specifically for
+the radSense V1.4 PCB.
+
+No changes to the electronic circuit, PCB layout
+or firmware were required.
+
+Hardware and firmware remain at version V1.4.
+
+### Design Files and Assembly Instructions
+
+[3D-Printed Protection Shield](hardware/3d-print/README.md)
+
 All notable changes to the radSense Geiger Counter
 project are documented in this file.
 
