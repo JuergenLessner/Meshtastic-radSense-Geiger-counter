@@ -9,6 +9,7 @@ into Meshtastic.
 
 ## Technical Documentation
 
+- [Bill of Materials (BOM)](bom.md)
 - [Safety Instructions](safety.md)
 - [High-Voltage Adjustment](voltage-adjustment.md)
 - [RadSens-Compatible I2C Interface](i2c-interface.md)
@@ -21,7 +22,7 @@ into Meshtastic.
 - [PCB Bottom Layer](../hardware/gerber/target/radSense_V1.4_PCB_BOT.pdf)
 - [Component Placement and Wire Jumpers](../hardware/gerber/target/radSense_V1.4_PCB_MNT.pdf)
 - [TARGET 3001! Project File](../hardware/gerber/target/radSense_V1.4.T3001)
-- [Gerber Manufacturing Files and BOM](../hardware/gerber/radSense__V1.4.zip)
+- [Gerber Manufacturing Files, BOM and CPL](../hardware/gerber/radSense__V1.4.zip)
 
 ## Firmware V1.4
 
