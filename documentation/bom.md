@@ -17,7 +17,7 @@
 | 1 | C1 | 10 nF (0.01 µF) | High-voltage capacitor, recommended minimum 630 V |
 | 1 | C2 | 220 pF | Ceramic capacitor |
 | 1 | C3 | 1 nF | Capacitor |
-| 1 | C4 | 100 nF (0.1 µF) | Capacitor |
+| 1 | C4 | 100 nF (0.1 µF) | Decoupling capacitor |
 | 1 | C5 | 100 µF | Electrolytic capacitor |
 | 1 | D1 | UF4007 | Fast rectifier diode |
 | 1 | D2 | 1N914 | Switching diode |
@@ -35,6 +35,9 @@
 | 1 | – | DIP-8 | IC socket |
 | 1 | – | PCB V1.4 | Printed circuit board |
 
+Insulated wire is additionally required for the wire
+jumpers shown in the component placement documentation.
+
 ## Optional Components
 
 The status LEDs D3 and D4 and their common resistor R10
@@ -43,7 +46,9 @@ are optional.
 The circuit operates without these components and no
 firmware modifications are required.
 
-Omitting these components slightly reduces power consumption.
+Omitting these components slightly reduces power consumption,
+which may be beneficial for battery-powered and solar-powered
+Meshtastic nodes.
 
 ## Additional Equipment for Programming
 
@@ -56,26 +61,38 @@ Omitting these components slightly reduces power consumption.
 The ATmega328P must be programmed externally before
 installation on the radSense PCB.
 
+Hardware revision V1.4 does not include an onboard ISP
+programming connector.
+
 [Programming Instructions](../firmware/README.md)
 
 ## Additional Equipment for High-Voltage Adjustment
 
 | Qty | Item | Description |
 |---:|---|---|
-| 1 | 1 GΩ resistor | Suitably rated high-voltage measurement resistor |
-| 1 | Digital multimeter | Known input impedance, typically 10 MΩ |
+| 1 | 1 GΩ resistor | High-voltage measurement resistor with a suitable working voltage rating |
+| 1 | Digital multimeter | Known input impedance, typically 10 MΩ, and suitable voltage rating |
 | – | Insulated test leads and clips | Measurement connections |
 | 1 | Insulated adjustment tool | High-voltage adjustment |
 
-The 1 GΩ resistor is required for the measurement method
-used during development and is not permanently installed
-on the PCB.
+The 1 GΩ resistor is used for measuring and adjusting
+the operating voltage of the Geiger-Müller tube.
+
+It is not permanently installed on the PCB.
+
+The resistor and all measurement equipment must be
+suitable for the maximum voltage that may occur.
+
+A suitably rated commercial high-impedance high-voltage
+probe may also be used.
 
 [High-Voltage Adjustment](voltage-adjustment.md)
 
 ## Hardware Documentation
 
 [Circuit Schematic V1.4](../hardware/gerber/target/radSense_V1.4_CIR.pdf)
+
+[Component Placement and Wire Jumpers](../hardware/gerber/target/radSense_V1.4_PCB_MNT.pdf)
 
 [Gerber Files, BOM and CPL](../hardware/gerber/radSense__V1.4.zip)
 
@@ -93,5 +110,7 @@ https://meshtastic.at/radsense-bauanleitung/
 ## Author
 
 Jürgen Lessner
+
+https://meshtastic.at/
 
 https://meshtastic.at/
