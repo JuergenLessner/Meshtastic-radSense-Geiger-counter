@@ -85,8 +85,9 @@ The radiation intensity is calculated using the
 number of accepted Geiger pulses, the actual measurement
 duration and the configured sensitivity factor.
 
-The default sensitivity factor for the SBM-20 tube
-is 105 pulses per µR.
+The configured sensitivity factor is 105 pulses per
+µR of exposure (equivalent to 105 counts per hour
+at a radiation intensity of 1 µR/h).
 
 The measurement registers are updated every 30 seconds.
 
