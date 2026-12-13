@@ -1,40 +1,89 @@
-# High-Voltage Adjustment
+# radSense – High-Voltage Adjustment
 
-## Overview
+## Operating Voltage
 
-The high-voltage generator provides the operating voltage
-required by the Geiger-Müller tube.
+The radSense Geiger Counter features an adjustable
+high-voltage generator based on the original MightyOhm
+circuit design.
 
-The nominal operating voltage for this project is 400 V DC.
-The actual voltage must be adjusted according to the
-specifications of the Geiger-Müller tube used.
+For the SBM-20 Geiger-Müller tube, the nominal operating
+voltage is approximately 400 V DC.
 
-## Required Equipment
+Other suitable Geiger-Müller tubes may require different
+operating voltages.
 
-- Digital multimeter
-- Suitable high-voltage measurement probe
-- Insulated adjustment tool
-- Suitable power supply
+Always refer to the specifications of the tube being used.
 
-## Safety
+## Measurement Points
 
-Read the [Safety Instructions](safety.md) before performing
-any high-voltage measurements or adjustments.
+| Component | Function |
+|---|---|
+| TP2 | High-voltage measurement point |
+| GND | Ground reference |
+| RV1 | High-voltage adjustment potentiometer |
+| TP1 | Geiger pulse signal |
 
-A standard multimeter may significantly influence the
-measured voltage due to its input impedance. A suitable
-high-impedance measurement probe is therefore required.
+## High-Voltage Measurement
 
-## High-Voltage Measurement Probe
+Due to the limited output current of the high-voltage
+generator, the input impedance of a conventional digital
+multimeter may significantly affect the measured voltage.
 
-A separate construction guide for the high-voltage
-measurement probe will be provided in this documentation.
+A suitable high-impedance, high-voltage measurement
+arrangement is therefore required.
 
-## Adjustment Procedure
+During development, a measurement arrangement using
+a high-value series resistor and a digital multimeter
+was used.
 
-Detailed measurement and adjustment instructions will
-be added after practical hardware testing.
+The actual voltage must be calculated according to
+the resistor value and the input impedance of the
+multimeter.
 
-## Documentation Status
+All measurement connections must be established before
+the power supply is switched on.
 
-Preliminary documentation – subject to revision.
+The resistor, measuring equipment and insulation must
+be rated for the applied voltage.
+
+## Voltage Adjustment
+
+The operating voltage is adjusted using potentiometer RV1.
+
+Adjustment must only be performed by qualified persons
+using suitable measuring equipment and insulated tools.
+
+Never touch the circuit or measurement connections
+while the device is powered.
+
+Disconnect the power supply after adjustment and verify
+that the high-voltage capacitors have been safely
+discharged before removing the measuring equipment.
+
+## Circuit Schematic
+
+[radSense V1.4 Circuit Schematic](../hardware/gerber/target/radSense_V1.4_CIR.pdf)
+
+## German Construction Guide
+
+The German construction guide includes further
+information and photographs of the measurement
+method used during development.
+
+https://meshtastic.at/radsense-bauanleitung/
+
+## Safety Warning
+
+The internally generated voltage of approximately
+400 V DC must never be touched.
+
+Read the following safety instructions before
+performing any measurements or adjustments:
+
+[Safety Instructions](safety.md)
+
+## Author
+
+Jürgen Lessner
+
+https://meshtastic.at/
