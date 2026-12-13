@@ -1,76 +1,94 @@
-# Safety Instructions
+# radSense – Safety Instructions
 
 ## High Voltage Warning
 
-The Meshtastic RadSens Geiger Counter generates a DC voltage
-of approximately 400 V to operate the Geiger-Müller tube.
+Although the radSense Geiger Counter operates from
+a 3.3 V power supply, the circuit generates a DC voltage
+of approximately 400 V.
 
-Although the circuit is powered by a low-voltage supply,
-the internally generated high voltage can cause electric
-shock and injury.
+This high voltage must never be touched, even though
+the available current is limited.
 
 ## Electrical Safety
 
 - Never touch high-voltage components or connections
   while the device is powered.
-- Disconnect the power supply before assembly, modification,
-  maintenance or repair.
-- Capacitors may retain a dangerous voltage after the
-  power supply has been disconnected.
-- Safely discharge the high-voltage capacitors and verify
-  the absence of voltage before handling the circuit.
-- Use only suitable measuring instruments and properly
-  rated high-voltage probes.
-- Never short-circuit the high-voltage output to discharge
-  the capacitors.
-- Install the circuit in a suitable insulated enclosure
-  to prevent accidental contact.
-- Keep the device away from moisture and conductive objects.
+- Disconnect the power supply before inserting or
+  removing components.
+- Capacitors may retain dangerous voltages after
+  the power supply has been disconnected.
+- Safely discharge the high-voltage capacitors and
+  verify the absence of voltage before handling
+  the circuit.
+- Never short-circuit the high-voltage output.
+- Use only suitably rated measuring instruments
+  and high-voltage measurement equipment.
+- Install the circuit in a suitable insulated enclosure.
+- Protect the circuit against moisture and condensation.
 - Keep the device out of reach of children.
 
 ## High-Voltage Adjustment
 
-High-voltage adjustment must only be performed by persons
-with appropriate knowledge and experience in electronics
-and high-voltage measurement.
+High-voltage adjustment must only be performed by
+persons with appropriate knowledge and experience
+in electronics and high-voltage measurement.
 
-Follow the separate high-voltage adjustment instructions
-provided in the project documentation.
+The measuring equipment must be connected before
+switching on the power supply.
 
-## Radiation Measurement
+Further information:
 
-This device is an experimental open-source radiation
-measurement instrument.
+[High-Voltage Adjustment](voltage-adjustment.md)
 
-It is not a calibrated or certified radiation protection
-instrument.
+## Measurement Limitations
 
-Measurement accuracy depends on the Geiger-Müller tube,
-operating voltage, calibration factor and measurement
-conditions.
+radSense is an experimental radiation measurement
+device intended for environmental monitoring.
 
-The device must not be used for:
+The 20 ms software pulse lockout suppresses unwanted
+electrical interference pulses.
 
-- Personal radiation protection.
-- Medical or diagnostic purposes.
-- Official radiation monitoring.
-- Assessment of health risks caused by ionizing radiation.
-- Safety-critical applications or emergency decisions.
+Up to approximately 100 µR/h, the systematic error
+caused by the pulse lockout is relatively small.
+
+Above 500 µR/h, the measurement error may reach 26%
+or more, resulting in an underestimation of the actual
+radiation intensity.
+
+These figures are theoretical estimates.
+
+The error increases with higher radiation levels.
 
 ## Intended Use
 
-This project is intended for educational purposes,
-electronics experimentation and non-safety-critical
-environmental radiation monitoring within the
-Meshtastic ecosystem.
+radSense is not a calibrated or certified radiation
+protection instrument.
+
+The device must not be used for:
+
+- Personal radiation protection
+- Medical or diagnostic purposes
+- Official radiation monitoring
+- Assessment of health risks
+- Safety-critical applications or emergency decisions
 
 ## Responsibility and Disclaimer
 
-Assembly, adjustment, modification and operation of
-the device are undertaken at the user's own risk.
+Assembly, adjustment, modification and operation
+of the device are undertaken at the user's own risk.
 
 The hardware and firmware are provided without warranty,
 subject to the applicable license terms and statutory law.
 
 The user is responsible for ensuring safe construction,
 installation and operation of the device.
+
+## German Construction Guide
+
+https://meshtastic.at/radsense-bauanleitung/
+
+## Author
+
+Jürgen Lessner
+
+https://meshtastic.at/
