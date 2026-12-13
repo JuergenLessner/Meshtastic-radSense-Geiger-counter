@@ -111,6 +111,4 @@ https://meshtastic.at/radsense-bauanleitung/
 
 Jürgen Lessner
 
-Meshtastic.at
-
 https://meshtastic.at/
