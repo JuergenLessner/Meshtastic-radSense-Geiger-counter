@@ -1,91 +1,148 @@
 # radSense – Safety Instructions
 
-## High Voltage Warning
+## General Safety Information
 
-Although the radSense Geiger Counter operates from
-a 3.3 V power supply, the circuit generates a DC voltage
-of approximately 400 V.
+radSense is a DIY Geiger counter intended for experimental
+environmental radiation monitoring and integration
+into Meshtastic.
 
-This high voltage must never be touched, even though
-the available current is limited.
+Assembly, commissioning and adjustment require appropriate
+knowledge and experience in electronics.
 
-## Electrical Safety
+## High Voltage
 
-- Never touch high-voltage components or connections
-  while the device is powered.
-- Disconnect the power supply before inserting or
-  removing components.
-- Capacitors may retain dangerous voltages after
-  the power supply has been disconnected.
-- Safely discharge the high-voltage capacitors and
-  verify the absence of voltage before handling
-  the circuit.
-- Never short-circuit the high-voltage output.
-- Use only suitably rated measuring instruments
-  and high-voltage measurement equipment.
-- Install the circuit in a suitable insulated enclosure.
-- Protect the circuit against moisture and condensation.
-- Keep the device out of reach of children.
+Although radSense operates from a 3.3 V DC power supply,
+the circuit generates approximately 400 V DC for the
+operation of the Geiger-Müller tube.
 
-## High-Voltage Adjustment
+This high voltage must never be touched.
 
-High-voltage adjustment must only be performed by
-persons with appropriate knowledge and experience
-in electronics and high-voltage measurement.
+Do not touch the PCB, electronic components, Geiger-Müller
+tube connections or high-voltage measurement points
+while the device is powered.
 
-The measuring equipment must be connected before
-switching on the power supply.
+Capacitors may retain dangerous voltages even after
+the power supply has been disconnected.
 
-Further information:
+Before working on the PCB, disconnect all power sources,
+safely discharge the high-voltage capacitors and verify
+the absence of voltage using suitable measurement equipment.
+
+## High-Voltage Measurement and Adjustment
+
+High-voltage measurements and adjustments must only
+be performed by persons with appropriate knowledge
+and experience.
+
+Use suitably rated measurement equipment, insulated
+test leads and an insulated adjustment tool.
+
+The 1 GΩ high-voltage measurement resistor must have
+a suitable working voltage rating.
+
+All measurement connections must be completed while
+the circuit is disconnected from the power supply
+and fully discharged.
+
+Never connect or disconnect measurement equipment
+while the circuit is powered or remains charged.
+
+Detailed measurement and adjustment instructions:
 
 [High-Voltage Adjustment](voltage-adjustment.md)
 
-## Measurement Limitations
+## 3D-Printed Protection Shield
 
-radSense is an experimental radiation measurement
-device intended for environmental monitoring.
+A two-part 3D-printed protection shield is available
+for the radSense V1.4 PCB.
 
-The 20 ms software pulse lockout suppresses unwanted
-electrical interference pulses.
+The lower and upper protection shields reduce the risk
+of accidental contact with the electronic components,
+the Geiger-Müller tube and the high-voltage section.
 
-Up to approximately 100 µR/h, the systematic error
-caused by the pulse lockout is relatively small.
+Recommended printing materials are PETG, ABS and ASA.
 
-Above 500 µR/h, the measurement error may reach 26%
-or more, resulting in an underestimation of the actual
-radiation intensity.
+Both parts can be secured using M3 hex socket head
+cap screws with a length of 10 to 16 mm.
 
-These figures are theoretical estimates.
+The screws are inserted from the lower part and screwed
+directly into the upper part.
 
-The error increases with higher radiation levels.
+Select a suitable screw length and ensure sufficient
+clearance between the metal screws and all electrical
+components, particularly the high-voltage section.
 
-## Intended Use
+Inspect the printed parts for damage, cracks and
+deformation before installation.
 
-radSense is not a calibrated or certified radiation
-protection instrument.
+Always disconnect the power supply and safely discharge
+the high-voltage capacitors before installing or removing
+the protection shield.
 
-The device must not be used for:
+The protection shield is not a certified electrical
+safety barrier and does not provide complete protection
+against accidental contact.
 
-- Personal radiation protection
-- Medical or diagnostic purposes
-- Official radiation monitoring
-- Assessment of health risks
-- Safety-critical applications or emergency decisions
+It does not replace appropriate electrical safety
+precautions or a suitable protective enclosure.
 
-## Responsibility and Disclaimer
+The STL files, OpenSCAD source file and assembly
+instructions are available here:
 
-Assembly, adjustment, modification and operation
-of the device are undertaken at the user's own risk.
+[3D-Printed Protection Shield](../hardware/3d-print/README.md)
 
-The hardware and firmware are provided without warranty,
-subject to the applicable license terms and statutory law.
+## Environmental Conditions
 
-The user is responsible for ensuring safe construction,
-installation and operation of the device.
+The radSense PCB and the 3D-printed protection shield
+are not waterproof.
 
-## German Construction Guide
+Protect the device against moisture, condensation,
+dust and excessive temperatures.
 
-https://meshtastic.at/radsense-bauanleitung/
+For outdoor operation, install the device in a suitable
+weather-resistant enclosure.
+
+Prevent unauthorized access, particularly by children.
+
+## Geiger-Müller Tube
+
+The SBM-20 Geiger-Müller tube must be handled carefully.
+
+Avoid mechanical damage, excessive pressure and
+short circuits at the electrical connections.
+
+When using alternative Geiger-Müller tubes, observe
+their specified operating voltage and electrical
+requirements.
+
+## Radiation Measurement Limitations
+
+radSense is intended for experimental environmental
+radiation monitoring.
+
+The device is not individually calibrated and is not
+a certified radiation protection instrument.
+
+The firmware uses a 20 ms pulse lockout to suppress
+unwanted electrical interference pulses.
+
+This results in an increasing underestimation of
+radiation intensity at higher pulse rates.
+
+Do not use radSense for personal radiation protection,
+medical applications, emergency decisions or applications
+where safety depends on accurate radiation measurements.
+
+Never rely on low radiation readings as proof that
+an environment is safe.
+
+## Further Documentation
+
+- [radSense Project Overview](../README.md)
+- [Technical Documentation](README.md)
+- [Bill of Materials](bom.md)
+- [High-Voltage Adjustment](voltage-adjustment.md)
+- [3D-Printed Protection Shield](../hardware/3d-print/README.md)
 
 ## Author
 
