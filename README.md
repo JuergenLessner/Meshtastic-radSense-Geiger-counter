@@ -324,7 +324,7 @@ Radiation measurements are displayed in µR/h.
 
 <p align="center">
   <a href="images/Radiation.png">
-    <img src="images/Radiation.png" width="500" alt="Radiation measurement in the Meshtastic Android app">
+    <img src="images/Radiation.jpeg" width="500" alt="Radiation measurement in the Meshtastic Android app">
   </a>
 </p>
 
