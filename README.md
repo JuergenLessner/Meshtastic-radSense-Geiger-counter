@@ -2,6 +2,19 @@
 
 ### An open-source Geiger counter with a RadSens-compatible I2C interface
 
+<p align="center">
+  <a href="images/radSense_1.4.jpeg">
+    <img src="images/radSense_1.4.jpeg" width="48%" alt="radSense V1.4 side view with SBM-20 Geiger-Müller tube">
+  </a>
+  <a href="images/radSense_1.4_protectionShield.jpeg">
+    <img src="images/radSense_1.4_protectionShield.jpeg" width="48%" alt="radSense V1.4 top view with protection shield and Heltec V3">
+  </a>
+</p>
+
+<p align="center">
+  <em>radSense V1.4 – Side view with SBM-20 tube and top view with 3D-printed protection shield and Heltec V3 Meshtastic node.</em>
+</p>
+
 radSense is a DIY Geiger counter designed for integration into
 the Meshtastic ecosystem.
 
@@ -33,6 +46,34 @@ The adjustable high-voltage generator and additional mounting
 positions allow the use of different suitable Geiger-Müller
 tubes.
 
+### Circuit Schematic
+
+<p align="center">
+  <a href="hardware/gerber/target/radSense_V1.4_CIR.pdf">
+    <img src="images/radSense_1.4_cir.png" width="750" alt="radSense V1.4 Circuit Schematic">
+  </a>
+</p>
+
+Click on the image to open the complete circuit schematic
+as a PDF document.
+
+### PCB Layout
+
+<p align="center">
+  <a href="images/radSense_1.4_layout.png">
+    <img src="images/radSense_1.4_layout.png" width="48%" alt="radSense V1.4 PCB Layout">
+  </a>
+  <a href="images/radSense_1.4_layout_solderside.png">
+    <img src="images/radSense_1.4_layout_solderside.png" width="48%" alt="radSense V1.4 PCB Solder Side">
+  </a>
+</p>
+
+<p align="center">
+  <em>PCB layout and solder-side view.</em>
+</p>
+
+Click on the images to view the original full-size graphics.
+
 ## Technical Specifications
 
 | Parameter | Specification |
@@ -40,6 +81,8 @@ tubes.
 | Hardware revision | V1.4 |
 | Microcontroller | ATmega328P-PU |
 | Supply voltage | 3.3 V DC |
+| Current consumption | Approx. 6 mA at 3.3 V |
+| Power consumption | Approx. 20 mW |
 | Clock frequency | Internal 8 MHz |
 | Geiger-Müller tube | SBM-20 |
 | Radiation detection | Beta and gamma |
@@ -50,11 +93,20 @@ tubes.
 | Software pulse lockout | 20 ms |
 | Measurement unit | µR/h |
 | Register resolution | 0.1 µR/h |
-| Current consumption | Approx. 6 mA at 3.3 V |
-| Power consumption | Approx. 20 mW |
 | PCB dimensions | 120 × 60 mm |
 | PCB copper layers | Single-sided |
 | Components | Through-hole technology |
+
+The specified current consumption was measured on the
+radSense module itself.
+
+The total current consumption of a complete Meshtastic
+sensor node depends on the connected Meshtastic hardware,
+its operating mode, configuration and additional peripherals.
+
+The Heltec V3 shown in the photographs is an example of a
+compatible Meshtastic node and is not a mandatory component
+of the radSense project.
 
 ## Hardware Design Files
 
@@ -65,13 +117,60 @@ reproduction are available in this repository.
 - [Circuit schematic (PDF)](hardware/gerber/target/radSense_V1.4_CIR.pdf)
 - [Complete PCB layout (PDF)](hardware/gerber/target/radSense_V1.4_PCB_ALL.pdf)
 - [PCB bottom layer (PDF)](hardware/gerber/target/radSense_V1.4_PCB_BOT.pdf)
+- [Black-and-white PCB etching template (PDF)](hardware/gerber/target/radSense_V1.4_PCB_BOT_BW.pdf)
 - [Component placement and wire jumpers (PDF)](hardware/gerber/target/radSense_V1.4_PCB_MNT.pdf)
 - [TARGET 3001! project file](hardware/gerber/target/radSense_V1.4.T3001)
 - [Gerber files, BOM and CPL (ZIP)](hardware/gerber/radSense__V1.4.zip)
 - [3D-printed protection shield](hardware/3d-print/README.md)
 
-The PCB can be manufactured by a PCB service or produced
-using suitable DIY PCB manufacturing equipment.
+## PCB Manufacturing
+
+The single-sided PCB can be manufactured using different
+production methods.
+
+### Professional PCB Manufacturing
+
+The supplied Gerber and drill files can be used to order
+the PCB from a commercial PCB manufacturing service.
+
+[Download Gerber Manufacturing Files](hardware/gerber/radSense__V1.4.zip)
+
+### Chemical Etching
+
+A dedicated black-and-white PCB layout is provided
+for conventional PCB etching.
+
+When printing the etching template, use a scale of 100%
+without automatic resizing and verify the dimensions
+and orientation before transferring the layout.
+
+The nominal PCB dimensions are 120 × 60 mm.
+
+[Download Black-and-White Etching Template](hardware/gerber/target/radSense_V1.4_PCB_BOT_BW.pdf)
+
+### CNC Isolation Milling
+
+The single-sided PCB design is also suitable for
+DIY manufacturing using a CNC milling machine.
+
+The Gerber and drill files can be imported into suitable
+PCB CAM software such as CopperCAM to generate toolpaths
+for isolation milling, drilling and contour milling.
+
+<p align="center">
+  <a href="images/radSense_1.4_copperCam.png">
+    <img src="images/radSense_1.4_copperCam.png" width="750" alt="PCB Isolation Milling Preparation in CopperCAM">
+  </a>
+</p>
+
+<p align="center">
+  <em>Preparation of PCB isolation milling toolpaths using CopperCAM.</em>
+</p>
+
+The CopperCAM image illustrates the PCB manufacturing
+process using an earlier development revision.
+
+Always use the current V1.4 Gerber files for manufacturing.
 
 ## 3D-Printed Protection Shield
 
@@ -81,6 +180,12 @@ for the radSense V1.4 PCB.
 The lower and upper protection shields reduce the risk
 of accidental contact with the electronic components,
 the Geiger-Müller tube and the high-voltage section.
+
+<p align="center">
+  <a href="images/radSense_1.4_protectionShield.jpeg">
+    <img src="images/radSense_1.4_protectionShield.jpeg" width="550" alt="Assembled radSense V1.4 with 3D-printed protection shield">
+  </a>
+</p>
 
 Both STL files and the editable OpenSCAD source file
 are provided.
@@ -101,6 +206,13 @@ The screws are inserted from the lower part and screwed
 directly into the upper part.
 
 No additional nuts are required.
+
+Both protection shields have been successfully printed,
+assembled and tested for mechanical fit.
+
+The editable OpenSCAD source file allows individual
+modifications and adaptations to different requirements
+and 3D printer tolerances.
 
 The protection shield is not a waterproof enclosure
 or a certified electrical safety barrier.
@@ -162,6 +274,8 @@ Meshtastic nodes.
 The operating voltage of the SBM-20 Geiger-Müller tube
 is adjusted to approximately 400 V DC using RV1.
 
+The recommended adjustment range is 390 to 410 V DC.
+
 A suitable high-impedance measurement arrangement
 is required for accurate adjustment.
 
@@ -216,14 +330,22 @@ electrical interference pulses.
 Up to approximately 100 µR/h, the resulting systematic
 measurement error due to the pulse lockout is relatively small.
 
-Above 500 µR/h, the measurement error may reach 26%
-or more, resulting in an underestimation of the actual
-radiation intensity.
+At an actual radiation intensity of approximately
+500 µR/h, the theoretical underestimation caused by
+the pulse lockout is about 23%.
+
+At approximately 600 µR/h, the theoretical
+underestimation reaches about 26%.
 
 The error increases with higher radiation levels.
 
-These figures are theoretical estimates and do not
-represent calibrated measurement results.
+These figures are theoretical estimates based on a
+non-paralyzable dead-time model and do not represent
+calibrated measurement results.
+
+The register resolution of 0.1 µR/h represents the
+digital encoding resolution and does not correspond
+to the actual measurement accuracy or counting resolution.
 
 radSense is an experimental environmental radiation
 monitoring device and not a certified radiation
@@ -240,6 +362,16 @@ protection instrument.
 - [3D-printed protection shield](hardware/3d-print/README.md)
 - [Credits and acknowledgements](CREDITS.md)
 - [Changelog](CHANGELOG.md)
+
+## Downloads and Releases
+
+The official GitHub releases provide versioned downloads
+of the hardware design files, firmware, 3D printing files
+and documentation.
+
+[View All Releases](https://github.com/JuergenLessner/Meshtastic-radSense-Geiger-counter/releases)
+
+[Latest Release](https://github.com/JuergenLessner/Meshtastic-radSense-Geiger-counter/releases/latest)
 
 ## German Documentation
 
@@ -306,6 +438,18 @@ https://github.com/meshtastic/firmware
 MiniCore:
 
 https://github.com/MCUdude/MiniCore
+
+TARGET 3001!:
+
+https://www.target3001.com/
+
+CopperCAM:
+
+https://www.galaad.net/
+
+OpenSCAD:
+
+https://openscad.org/
 
 ## About This Project
 
