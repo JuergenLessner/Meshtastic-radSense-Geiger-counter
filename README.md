@@ -322,6 +322,16 @@ telemetry transmission interval.
 
 Radiation measurements are displayed in µR/h.
 
+<p align="center">
+  <a href="images/Radiation.png">
+    <img src="images/Radiation.png" width="500" alt="Radiation measurement in the Meshtastic Android app">
+  </a>
+</p>
+
+<p align="center">
+  <em>Radiation measurement displayed in the Meshtastic Android app under Environment Metrics.</em>
+</p>
+
 ## Measurement Limitations
 
 The 20 ms software pulse lockout suppresses unwanted
