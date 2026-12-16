@@ -334,32 +334,42 @@ Radiation measurements are displayed in µR/h.
 
 ## Measurement Limitations
 
-The 20 ms software pulse lockout suppresses unwanted
-electrical interference pulses.
+## Measurement Accuracy and Limitations
 
-Up to approximately 100 µR/h, the resulting systematic
-measurement error due to the pulse lockout is relatively small.
+To suppress unwanted electrical interference pulses, a software-based pulse lockout period of 20 milliseconds has been implemented in the firmware.
 
-At an actual radiation intensity of approximately
-500 µR/h, the theoretical underestimation caused by
-the pulse lockout is about 23%.
+After each accepted Geiger pulse, any additional pulses occurring within this period are ignored. This measure improves the suppression of interference pulses but may also result in genuine Geiger pulses not being recorded.
 
-At approximately 600 µR/h, the theoretical
-underestimation reaches about 26%.
+At radiation levels of up to approximately 100 µR/h, the statistically expected measurement deviation caused by this pulse lockout is comparatively small. With a favourable temporal distribution of Geiger pulses, this deviation may be entirely absent.
 
-The error increases with higher radiation levels.
+At higher radiation levels, the measurement deviation may increase, as a higher pulse rate increases the probability of Geiger pulses occurring within the software-based lockout period and consequently not being recorded.
 
-These figures are theoretical estimates based on a
-non-paralyzable dead-time model and do not represent
-calibrated measurement results.
+As long as at least 20 milliseconds elapse between consecutive Geiger pulses, no measurement deviation is introduced by the pulse lockout.
 
-The register resolution of 0.1 µR/h represents the
-digital encoding resolution and does not correspond
-to the actual measurement accuracy or counting resolution.
+The following table shows the statistically expected measurement value, the minimum possible deviation under optimal pulse distribution, and the statistically expected deviation assuming a random temporal distribution of Geiger pulses.
 
-radSense is an experimental environmental radiation
-monitoring device and not a certified radiation
-protection instrument.
+| Actual radiation level | Statistically expected reading | Minimum possible deviation | Statistically expected deviation |
+|---:|---:|---:|---:|
+| 10 µR/h | 9.94 µR/h | 0% | −0.58% |
+| 50 µR/h | 48.58 µR/h | 0% | −2.83% |
+| 100 µR/h | 94.49 µR/h | 0% | −5.51% |
+| 200 µR/h | 179.10 µR/h | 0% | −10.45% |
+| 500 µR/h | 387.10 µR/h | 0% | −22.58% |
+| 600 µR/h | 444.44 µR/h | 0% | −25.93% |
+| 1,000 µR/h | 631.58 µR/h | 0% | −36.84% |
+| 2,000 µR/h | 923.08 µR/h | −14.29% | −53.85% |
+
+These figures represent theoretical deviations caused by the software-based pulse lockout, assuming randomly distributed Geiger pulses and a non-paralyzable dead-time model.
+
+The actual measurement deviation depends on the temporal distribution of the Geiger pulses and may be either smaller or greater than the statistically expected deviation.
+
+Due to the 20-millisecond pulse lockout, a maximum of 50 Geiger pulses per second can be recorded. Based on the sensitivity factor used in the firmware, this results in a theoretical upper measurement limit of approximately 1,714 µR/h. Above this level, complete pulse detection is no longer possible, even with an optimal temporal distribution of Geiger pulses.
+
+Other potential sources of measurement deviation, such as the characteristics of the Geiger-Müller tube, operating voltage, statistical fluctuations in radioactive decay, or the electronic circuitry, are not included in these calculations.
+
+The transmitted measurement resolution of 0.1 µR/h represents the digital register resolution only and must not be confused with actual measurement accuracy.
+
+The radSense is particularly suitable for experimental monitoring of natural background radiation and its variations over time. However, it is not a calibrated or certified radiation protection instrument.
 
 ## Documentation
 
